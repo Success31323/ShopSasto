@@ -2,6 +2,7 @@ import HomeSlider from "@/components/HomeSlider";
 import CatSlider from "@/components/CatSlider";
 import PopularProducts from "@/components/PopularProducts";
 import Banners from "@/components/Banners";
+import ProductRow from "@/components/ProductRow";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <CatSlider />
       <PopularProducts />
       <Banners />
+      <ProductRow />
     </>
   );
 }
