@@ -35,6 +35,16 @@ const Footer = () => {
               +977 2342342344
             </span>
 
+            <div className="flex items-center gap-3 mt-2">
+              <IoChatbubblesOutline className="text-[40px] text-primary" />
+              <span className="text-[16px] font-[600] text-gray-700 leading-snug">
+                Online Chat
+                <br />
+                <small className="font-normal text-gray-600">Get Expert Help</small>
+              </span>
+            </div>
+          </div>
+
             </div>
       </div>
     </footer>
