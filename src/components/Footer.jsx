@@ -45,7 +45,32 @@ const Footer = () => {
             </div>
           </div>
 
+          <div className="lg:w-[35%] flex justify-between gap-6 px-0 lg:px-6">
+            <div>
+              <h3 className="text-[16px] font-[600] text-gray-800">Products</h3>
+              <ul className="mt-4 flex flex-col gap-2 list-none">
+                <li>
+                  <Link href="/" className="text-[15px] font-[600] text-gray-600 hover:text-primary transition">
+                    Prices Drop
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/" className="text-[15px] font-[600] text-gray-600 hover:text-primary transition">
+                    New Products
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/" className="text-[15px] font-[600] text-gray-600 hover:text-primary transition">
+                    Best Sales
+                  </Link>
+                </li>
+              </ul>
             </div>
+
+
+            </div>
+
+          </div>
       </div>
     </footer>
   );
