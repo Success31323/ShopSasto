@@ -18,6 +18,21 @@ const Footer = () => {
             </div>
           </div>
         </div>
+
+        <div className="flex flex-col lg:flex-row justify-between py-8 gap-6">
+          <div className="lg:w-[25%] flex flex-col gap-3 lg:border-r border-gray-300 pr-4">
+            <h3 className="text-[20px] font-[700] text-gray-800">Contact Us</h3>
+            <p className="text-[14px] text-gray-600">
+              Shopsasto Store, New Road
+            </p>
+            <Link
+              href="mailto:support@shopsasto.com"
+              className="text-[15px] font-[600] text-gray-700 hover:text-primary transition"
+            >
+              support@Shopsasto.com
+            </Link>
+
+            </div>
       </div>
     </footer>
   );
