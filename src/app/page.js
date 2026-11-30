@@ -11,7 +11,8 @@ export default function Home() {
       <CatSlider />
       <PopularProducts />
       <Banners />
-      <ProductRow />
+      <ProductRow titile="Latest Products"/>
+      <ProductRow titile="Featured Prodcuts"/>
     </>
   );
 }
