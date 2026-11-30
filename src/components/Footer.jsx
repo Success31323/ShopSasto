@@ -31,6 +31,9 @@ const Footer = () => {
             >
               support@Shopsasto.com
             </Link>
+            <span className="text-[20px] font-[700] text-primary">
+              +977 2342342344
+            </span>
 
             </div>
       </div>
