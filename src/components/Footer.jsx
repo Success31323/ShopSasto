@@ -66,11 +66,35 @@ const Footer = () => {
                 </li>
               </ul>
             </div>
-
-
+            <div>
+              <h3 className="text-[16px] font-[600] text-gray-800">Our Company</h3>
+              <ul className="mt-4 flex flex-col gap-2 list-none">
+                <li>
+                  <Link href="/" className="text-[15px] font-[600] text-gray-600 hover:text-primary transition">
+                    Delivery
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/" className="text-[15px] font-[600] text-gray-600 hover:text-primary transition">
+                    Legal Notice
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/" className="text-[15px] font-[600] text-gray-600 hover:text-primary transition">
+                    About Us
+                  </Link>
+                </li>
+              </ul>
             </div>
+            
+
 
           </div>
+          </div>
+
+         
+
+          
       </div>
     </footer>
   );
