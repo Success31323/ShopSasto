@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { FaShippingFast, FaFacebookF, FaYoutube, FaInstagram } from "react-icons/fa";
 import { IoChatbubblesOutline } from "react-icons/io5";
@@ -17,22 +16,24 @@ const Footer = () => {
               <p className="text-[13px] text-gray-600">For all orders over $100</p>
             </div>
           </div>
+          {/* Repeat similar blocks for the remaining columns */}
         </div>
 
+        {/* Middle Columns: Contact, Links, Newsletter */}
         <div className="flex flex-col lg:flex-row justify-between py-8 gap-6">
           <div className="lg:w-[25%] flex flex-col gap-3 lg:border-r border-gray-300 pr-4">
             <h3 className="text-[20px] font-[700] text-gray-800">Contact Us</h3>
             <p className="text-[14px] text-gray-600">
-              Shopsasto Store, New Road
+              BoroBazar Store, Main Market Road
             </p>
             <Link
-              href="mailto:support@shopsasto.com"
+              href="mailto:support@borobazar.com"
               className="text-[15px] font-[600] text-gray-700 hover:text-primary transition"
             >
-              support@Shopsasto.com
+              support@borobazar.com
             </Link>
             <span className="text-[20px] font-[700] text-primary">
-              +977 2342342344
+              +91 98765 83210
             </span>
 
             <div className="flex items-center gap-3 mt-2">
@@ -66,6 +67,7 @@ const Footer = () => {
                 </li>
               </ul>
             </div>
+
             <div>
               <h3 className="text-[16px] font-[600] text-gray-800">Our Company</h3>
               <ul className="mt-4 flex flex-col gap-2 list-none">
@@ -86,15 +88,17 @@ const Footer = () => {
                 </li>
               </ul>
             </div>
-            
-
-
-          </div>
           </div>
 
-         
+          {/* Syb here */}
+        </div>
+      </div>
 
-          
+      {/* Bottom Strip */}
+      
+
+          {/* Payment here */}
+        </div>
       </div>
     </footer>
   );
