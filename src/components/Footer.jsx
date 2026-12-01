@@ -145,6 +145,9 @@ const Footer = () => {
 
           <div className="flex items-center gap-1">
             <Image src="/visa.png" alt="visa" width={40} height={24} className="h-auto" />
+            <Image src="/mastercard.png" alt="mastercard" width={40} height={24} className="h-auto" />
+            <Image src="/Esewa.png" alt="mastercard" width={40} height={24} className="h-auto" />
+            
           </div>
 
          </div>
