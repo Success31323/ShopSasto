@@ -136,8 +136,11 @@ const Footer = () => {
               className="w-[35px] h-[35px] rounded-full bg-white border border-gray-200 flex items-center justify-center group hover:bg-primary transition">
               <FaInstagram size={16} className="text-gray-600 group-hover:text-white transition" />
             </Link>
-            
           </div>
+
+          <p className="text-[14px] text-gray-600 text-center">
+            &copy; Ecommerce Template. All rights reserved.
+          </p>
 
          </div>
          </div>
