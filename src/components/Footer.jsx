@@ -90,7 +90,14 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Syb here */}
+          <div className="lg:w-[40%] lg:pl-6">
+            <h3 className="text-[16px] font-[600] text-gray-800">
+              Subscribe to Newsletter
+            </h3>
+            <p className="text-[14px] text-gray-600 mt-2">
+              Subscribe to our latest newsletter to get news about special discounts.
+            </p>
+            </div>
         </div>
       </div>
 
@@ -98,8 +105,7 @@ const Footer = () => {
       
 
           {/* Payment here */}
-        </div>
-      </div>
+
     </footer>
   );
 };
