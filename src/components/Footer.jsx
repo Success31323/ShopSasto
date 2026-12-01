@@ -116,7 +116,20 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Bottom Strip */}
+      <div className="border-t border-gray-300 py-3 bg-white">
+        <div className="container flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div className="flex items-center gap-2">
+            <Link
+              href="/"
+              
+            >
+              <FaFacebookF size={16} className="text-gray-600 group-hover:text-white transition" />
+            </Link>
+            
+          </div>
+
+         </div>
+         </div>
       
 
           {/* Payment here */}
