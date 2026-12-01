@@ -124,6 +124,12 @@ const Footer = () => {
               className="w-[35px] h-[35px] rounded-full bg-white border border-gray-200 flex items-center justify-center group hover:bg-primary transition">
               <FaFacebookF size={16} className="text-gray-600 group-hover:text-white transition" />
             </Link>
+
+            <Link
+              href="/"
+              className="w-[35px] h-[35px] rounded-full bg-white border border-gray-200 flex items-center justify-center group hover:bg-primary transition">
+              <FaYoutube size={16} className="text-gray-600 group-hover:text-white transition" />
+            </Link>
             
           </div>
 
