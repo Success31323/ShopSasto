@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { FaShippingFast, FaFacebookF, FaYoutube, FaInstagram } from "react-icons/fa";
 import { IoChatbubblesOutline } from "react-icons/io5";
 
@@ -141,6 +142,10 @@ const Footer = () => {
           <p className="text-[14px] text-gray-600 text-center">
             &copy; Ecommerce Template. All rights reserved.
           </p>
+
+          <div className="flex items-center gap-1">
+            <Image src="/visa.png" alt="visa" width={40} height={24} className="h-auto" />
+          </div>
 
          </div>
          </div>
