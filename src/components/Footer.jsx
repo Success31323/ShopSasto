@@ -97,6 +97,21 @@ const Footer = () => {
             <p className="text-[14px] text-gray-600 mt-2">
               Subscribe to our latest newsletter to get news about special discounts.
             </p>
+            <form className="mt-4 flex flex-col gap-3">
+              <input
+                type="email"
+                placeholder="Your Email Address"
+                className="w-full h-[45px] bg-white border border-gray-300 rounded-lg px-4 outline-none"
+              />
+              <div>
+                <button
+                  type="submit"
+                  className="btn-g px-5 py-2 rounded-md font-[600] cursor-pointer"
+                >
+                  Subscribe
+                </button>
+              </div>
+            </form>
             </div>
         </div>
       </div>
