@@ -88,6 +88,21 @@ const Sidebar = () => {
           </Button>
         </div>
 
+        <Collapse isOpened={isOpenRatingFilter}>
+          <div className="flex flex-col gap-1">
+            {[5, 4, 3, 2, 1].map((stars) => (
+              <div key={stars} className="flex items-center gap-1">
+                <Checkbox size="small" />
+                <div className="flex items-center gap-1 text-amber-400">
+                  {Array.from({ length: stars }).map((_, idx) => (
+                    <FaStar key={idx} size={16} />
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </Collapse>
+
 
         </div>
     </aside>
