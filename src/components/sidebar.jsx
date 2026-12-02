@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Collapse } from "react-collapse";
+import RangeSlider from "react-range-slider-input";
 import { Checkbox, FormControlLabel, FormGroup, Button } from "@mui/material";
 import { FaAngleDown, FaAngleUp, FaStar } from "react-icons/fa";
 
@@ -18,6 +19,8 @@ const categories = [
 
 const Sidebar = () => {
     const [isOpenCategoryFilter, setIsOpenCategoryFilter] = useState(true);
+    const [isOpenRatingFilter, setIsOpenRatingFilter] = useState(true);
+    const [price, setPrice] = useState([0, 1000]);
 
   return (
     <aside className="sidebar sticky top-[150px]">
@@ -47,6 +50,27 @@ const Sidebar = () => {
             </FormGroup>
           </div>
         </Collapse>
+      </div>
+
+
+
+      <div className="box mb-5">
+        <h3 className="text-[16px] font-[600] text-gray-700 mb-4">
+          Filter by Price
+        </h3>
+
+        <RangeSlider
+          value={price}
+          onInput={setPrice}
+          min={0}
+          max={1000}
+          step={5}
+        />
+
+        <div className="flex items-center justify-between mt-3 text-[14px] font-[600] text-gray-700">
+          <span>From: ${price[0]}</span>
+          <span>To: ${price[1]}</span>
+        </div>
       </div>
     </aside>
   );
