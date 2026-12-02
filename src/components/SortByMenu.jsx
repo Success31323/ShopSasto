@@ -33,6 +33,10 @@ export default function SortByMenu() {
       </Button>
 
       <Menu anchorEl={anchorEl} open={open} onClose={() => handleClose()}>
+        <MenuItem onClick={() => handleClose("Name, A to Z")}>Name, A to Z</MenuItem>
+        <MenuItem onClick={() => handleClose("Name, Z to A")}>Name, Z to A</MenuItem>
+        <MenuItem onClick={() => handleClose("Price, Low to High")}>Price, Low to High</MenuItem>
+        <MenuItem onClick={() => handleClose("Price, High to Low")}>Price, High to Low</MenuItem>
       </Menu>
     </div>
   );
