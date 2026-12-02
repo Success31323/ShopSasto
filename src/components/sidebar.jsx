@@ -1,8 +1,9 @@
 "use client";
 
-import React from 'react'
-
-
+import React, { useState } from "react";
+import { Collapse } from "react-collapse";
+import { Checkbox, FormControlLabel, FormGroup, Button } from "@mui/material";
+import { FaAngleDown, FaAngleUp, FaStar } from "react-icons/fa";
 
 const categories = [
   "Fruits & Vegetables",
@@ -15,11 +16,12 @@ const categories = [
   "Grocery & Staples",
 ];
 
-const sidebar = () => {
+const Sidebar = () => {
+    const [isOpenCategoryFilter, setIsOpenCategoryFilter] = useState(true);
+
   return (
-    <div>
-        <aside className='sticky'>
-            <div className="box mb-4">
+    <aside className="sidebar sticky top-[150px]">
+        <div className="box mb-4">
         <div className="flex items-center justify-between mb-2">
           <h3 className="text-[16px] font-[600] text-gray-700">
             Shop by Category
@@ -46,11 +48,8 @@ const sidebar = () => {
           </div>
         </Collapse>
       </div>
+    </aside>
+  );
+};
 
-        </aside>
-      
-    </div>
-  )
-}
-
-export default sidebar
+export default Sidebar;

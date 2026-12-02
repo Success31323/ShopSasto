@@ -67,3 +67,42 @@
   background-color: var(--color-primary);
   color: #ffffff;
 }
+
+/* Custom scrollbar for category filter list */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cccccc;
+  border-radius: 6px;
+}
+
+/* MUI Checkbox active fill */
+.MuiCheckbox-root.Mui-checked .MuiSvgIcon-root {
+  color: var(--color-primary) !important;
+}
+
+/* Range slider active bar & thumbs */
+.range-slider .range-slider__range {
+  background: var(--color-primary) !important;
+  height: 5px !important;
+}
+
+.range-slider .range-slider__thumb {
+  background: var(--color-primary) !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+
+/* MUI Menu item font size */
+.MuiMenuItem-root {
+  font-size: 14px !important;
+}
+
+/* MUI Pagination selected page button */
+.MuiPaginationItem-root.Mui-selected {
+  background-color: var(--color-primary) !important;
+  color: #ffffff !important;
+}
