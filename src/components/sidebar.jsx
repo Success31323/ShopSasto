@@ -72,6 +72,24 @@ const Sidebar = () => {
           <span>To: ${price[1]}</span>
         </div>
       </div>
+
+
+
+      <div className="box">
+        <div className="flex items-center justify-between mb-2">
+          <h3 className="text-[16px] font-[600] text-gray-700">
+            Filter by Rating
+          </h3>
+          <Button
+            onClick={() => setIsOpenRatingFilter(!isOpenRatingFilter)}
+            className="!min-w-[35px] !w-[35px] !h-[35px] !rounded-full !text-gray-800"
+          >
+            {isOpenRatingFilter ? <FaAngleUp size={18} /> : <FaAngleDown size={18} />}
+          </Button>
+        </div>
+
+
+        </div>
     </aside>
   );
 };
