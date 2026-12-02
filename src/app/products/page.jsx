@@ -2,9 +2,14 @@ import React from 'react'
 
 const page = () => {
   return (
-    <div>
-      
-    </div>
+    <section className="py-5 bg-white">
+        <div className='container'>
+            <div className='sidewrapper w-[25%]'>
+                <sidebar />
+            </div>
+        </div>
+
+    </section>
   )
 }
 
