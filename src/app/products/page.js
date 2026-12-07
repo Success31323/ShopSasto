@@ -1,5 +1,6 @@
 import React from "react";
 import Sidebar from "@/components/Sidebar";
+import SortByMenu from "@/components/SortByMenu";
 import ProductItem from "@/components/ProductItem";
 import Pagination from "@mui/material/Pagination";
 import Stack from "@mui/material/Stack";

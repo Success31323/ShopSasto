@@ -1,70 +1,39 @@
 "use client";
 
-import React, { useState } from "react";
-import Button from "@mui/material/Button";
-import Menu from "@mui/material/Menu";
-import MenuItem from "@mui/material/MenuItem";
+import React from "react";
+import Sidebar from "@/components/Sidebar";
+import SortByMenu from "@/components/SortByMenu";
+import ProductItem from "@/components/ProductItem";
+import Pagination from "@mui/material/Pagination";
 
-export default function SortByMenu() {
-  const [sortBy, setSortBy] = useState("Name, A to Z");
-  const [anchorEl, setAnchorEl] = useState(null);
-  const open = Boolean(anchorEl);
-
-  const handleClick = (event) => {
-    setAnchorEl(event.currentTarget);
-  };
-
-  const handleClose = (option) => {
-    if (typeof option === "string") {
-      setSortBy(option);
-    }
-    setAnchorEl(null);
-  };
-
+export default function ProductsPage() {
   return (
-    <div className="flex items-center gap-3 relative">
-      <span className="text-[14px] text-gray-700 font-[600]">Sort By:</span>
+    <section className="py-5 bg-white">
+      <div className="container flex gap-4">
+        <div className="w-[25%]">
+          <Sidebar />
+        </div>
 
-      "use client";
+        <div className="w-[75%]">
+          <div className="topStrip w-full bg-gray-100 rounded-md h-[50px] px-4 flex items-center justify-between">
+            <span className="text-[15px] text-gray-700 font-[600]">
+              There are 25 products.
+            </span>
 
-import React, { useState } from "react";
-import Button from "@mui/material/Button";
-import Menu from "@mui/material/Menu";
-import MenuItem from "@mui/material/MenuItem";
+            <SortByMenu />
+          </div>
 
-export default function SortByMenu() {
-  const [sortBy, setSortBy] = useState("Name, A to Z");
-  const [anchorEl, setAnchorEl] = useState(null);
-  const open = Boolean(anchorEl);
+          <div className="grid grid-cols-5 gap-5 py-5">
+            {Array.from({ length: 10 }).map((_, i) => (
+              <ProductItem key={i} />
+            ))}
+          </div>
 
-  const handleClick = (event) => {
-    setAnchorEl(event.currentTarget);
-  };
-
-  const handleClose = (option) => {
-    if (typeof option === "string") {
-      setSortBy(option);
-    }
-    setAnchorEl(null);
-  };
-
-  return (
-    <div className="flex items-center gap-3 relative">
-      <span className="text-[14px] text-gray-700 font-[600]">Sort By:</span>
-
-      <Button
-        onClick={handleClick}
-        className="!bg-white !text-gray-900 !capitalize !px-3 !py-1 !text-[14px] !font-[600] !shadow-sm"
-      >
-        {sortBy}
-      </Button>
-
-      <Menu anchorEl={anchorEl} open={open} onClose={() => handleClose()}>
-        <MenuItem onClick={() => handleClose("Name, A to Z")}>Name, A to Z</MenuItem>
-        <MenuItem onClick={() => handleClose("Name, Z to A")}>Name, Z to A</MenuItem>
-        <MenuItem onClick={() => handleClose("Price, Low to High")}>Price, Low to High</MenuItem>
-        <MenuItem onClick={() => handleClose("Price, High to Low")}>Price, High to Low</MenuItem>
-      </Menu>
-    </div>
+          <div className="flex items-center justify-center mt-5">
+            <Pagination count={10} showFirstButton showLastButton />
+          </div>
+        </div>
+      </div>
+    </section>
   );
 }
