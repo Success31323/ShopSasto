@@ -22,7 +22,7 @@ export default function ProductsPage() {
               There are 25 products.
             </span>
 
-            {/* Sort By Menu goes here */}
+            <SortByMenu />
           </div>
 
           {/* 5-Column Product Grid */}
