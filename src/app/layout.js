@@ -1,6 +1,5 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { CartProvider } from "@/context/CartContext";
 import "./globals.css";
 
 export const metadata = {
@@ -14,12 +13,10 @@ export default function RootLayout({ children }) {
       lang="en"
     >
       <body className='bg-white text-black'>
-        <CartProvider>
           <Header/>
           {children}
           <Footer/>
 
-        </CartProvider>
       </body>
     </html>
   );
