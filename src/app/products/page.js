@@ -44,8 +44,8 @@ export default function ProductsPage() {
 
               <button
                 disabled={product.stock === 0}
-                className="mt-3 w-full rounded bg-teal-500 py-2 text-sm font-medium text-white transition duration-200 hover:bg-teal-600 hover:shadow-md active:scale-95 disabled:cursor-not-allowed disabled:bg-gray-300 disabled:hover:shadow-none"
-              >
+                className="mt-3 w-full rounded bg-black py-2 text-sm font-medium text-white transition duration-200 hover:bg-primary hover:shadow-md active:scale-95 disabled:cursor-not-allowed disabled:bg-gray-300 disabled:hover:brightness-100 disabled:hover:shadow-none"
+>
                 {product.stock === 0 ? "Out of stock" : "Add to Cart"}
               </button>
             </div>
