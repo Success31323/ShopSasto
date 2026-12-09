@@ -1,6 +1,6 @@
 import Sidebar from "@/components/Sidebar";
 import SortByMenu from "@/components/SortByMenu";
-import { getAllProducts } from "@/data/products";
+import { getAllProducts } from "@/data/product";
 
 export default function ProductsPage() {
   const products = getAllProducts();
@@ -44,4 +44,9 @@ export default function ProductsPage() {
       </div>
     </section>
   );
+}
+
+
+export function getProductById(id) {
+  return products.find((p) => p.id === Number(id));
 }
