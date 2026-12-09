@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import SortByMenu from "@/components/SortByMenu";
 import { getAllProducts } from "@/data/product";
