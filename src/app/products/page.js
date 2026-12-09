@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import SortByMenu from "@/components/SortByMenu";
-import { getAllProducts } from "@/data/product";
+import { getAllProducts } from "@/data/products";
 
 export default function ProductsPage() {
   const products = getAllProducts();
@@ -22,7 +22,11 @@ export default function ProductsPage() {
 
         <div className="grid grid-cols-2 gap-5 py-5 md:grid-cols-3 lg:grid-cols-4">
           {products.map((product) => (
-            <div key={product.id} className="rounded-lg border bg-white p-3">
+            <Link
+              key={product.id}
+              href={`/products/${product.id}`}
+              className="rounded-lg border bg-white p-3 transition duration-200 hover:-translate-y-1 hover:shadow-lg"
+            >
               <img
                 src={product.image}
                 alt={product.name}
@@ -39,15 +43,10 @@ export default function ProductsPage() {
               {product.stock === 0 && (
                 <p className="mt-1 text-xs text-red-500">Out of stock</p>
               )}
-            </div>
+            </Link>
           ))}
         </div>
       </div>
     </section>
   );
-}
-
-
-export function getProductById(id) {
-  return products.find((p) => p.id === Number(id));
 }

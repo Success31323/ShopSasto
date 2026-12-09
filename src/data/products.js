@@ -9,6 +9,7 @@ export const products = [
     category: "Fruits & Vegetables",
     image: "/fruits.png",
     stock: 20,
+    Button: "Add to cart"
   },
   {
     id: 2,
@@ -69,4 +70,9 @@ export const products = [
 
 export function getAllProducts() {
   return products;
+}
+
+
+export function getProductById(id) {
+  return products.find((p) => p.id === Number(id));
 }
