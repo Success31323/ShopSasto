@@ -10,6 +10,7 @@ export const products = [
     image: "/fruits.png",
     stock: 20,
     description: "Crisp, juicy apples picked fresh from local farms. Great for snacking, salads and baking.",
+    reviews: 0,
     images: ["/fruits.png", "/fruits.png"], // main + thumbnails
   },
 
