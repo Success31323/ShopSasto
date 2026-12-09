@@ -9,8 +9,10 @@ export const products = [
     category: "Fruits & Vegetables",
     image: "/fruits.png",
     stock: 20,
-    Button: "Add to cart"
+    description: "Crisp, juicy apples picked fresh from local farms. Great for snacking, salads and baking.",
+    images: ["/fruits.png", "/fruits.png"], // main + thumbnails
   },
+
   {
     id: 2,
     name: "Premium Chicken Cuts",
@@ -76,3 +78,4 @@ export function getAllProducts() {
 export function getProductById(id) {
   return products.find((p) => p.id === Number(id));
 }
+

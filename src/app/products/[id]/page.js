@@ -7,9 +7,15 @@ export default async function ProductPage({ params }) {
 
   if (!product) notFound();
 
-  return (
+    return (
     <section className="container mx-auto p-6">
-      <h1 className="text-2xl font-bold">{product.name}</h1>
+      <div className="grid gap-10 md:grid-cols-2">
+        <img
+          src={product.image}
+          alt={product.name}
+          className="w-40% h-50% rounded-lg border object-contain p-6"
+        />
+      </div>
     </section>
   );
 }
