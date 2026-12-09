@@ -2,6 +2,7 @@ import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import SortByMenu from "@/components/SortByMenu";
 import { getAllProducts } from "@/data/products";
+import AddToCartButton from "@/components/AddToCartButton";
 
 export default function ProductsPage() {
   const products = getAllProducts();
@@ -42,12 +43,7 @@ export default function ProductsPage() {
                 </div>
               </Link>
 
-              <button
-                disabled={product.stock === 0}
-                className="mt-3 w-full rounded bg-black py-2 text-sm font-medium text-white transition duration-200 hover:bg-primary hover:shadow-md active:scale-95 disabled:cursor-not-allowed disabled:bg-gray-300 disabled:hover:brightness-100 disabled:hover:shadow-none"
->
-                {product.stock === 0 ? "Out of stock" : "Add to Cart"}
-              </button>
+              <AddToCartButton product={product} />
             </div>
           ))}
         </div>
