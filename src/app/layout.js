@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { CartProvider } from "@/context/CartContext";
+import { WishlistProvider } from "@/context/WishlistContext";
 import "./globals.css";
 
 export const metadata = {
@@ -15,9 +16,11 @@ export default function RootLayout({ children }) {
     >
       <body className='bg-white text-black'>
           <CartProvider>
-            <Header/>
-            {children}
-            <Footer/>
+            <WishlistProvider>
+              <Header/>
+              {children}
+              <Footer/>
+            </WishlistProvider>
           </CartProvider>
 
       </body>
