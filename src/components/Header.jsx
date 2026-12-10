@@ -6,6 +6,7 @@ import Search from './Search';
 import Nav from './Nav'
 import { CiHeart } from "react-icons/ci";
 import { IoCartOutline } from "react-icons/io5";
+import CartCount from './CartCount';
 
 
 /* Used React icons and buttons from Matrials UI along with react swiper */
@@ -36,7 +37,8 @@ const Header = () => {
 
 
                             <Link href={"/cart"} className='relative'>
-                            <IoCartOutline size= {30} className='text-black-800 hover:text-primary'/>
+                            <IoCartOutline size= {30} className='text-black-800 hover:bg-red-600'/>
+                            <CartCount />
                             </Link>
                         </div>    
 
