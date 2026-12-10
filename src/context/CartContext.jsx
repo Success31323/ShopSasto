@@ -1,10 +1,25 @@
 "use client";
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 
 const CartContext = createContext(null);
 
 export function CartProvider({ children }) {
   const [items, setItems] = useState([]);
+  const [loaded, setLoaded] = useState(false);
+
+  // Load the saved cart once, when the app first opens
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("cart");
+      if (saved) setItems(JSON.parse(saved));
+    } catch {}
+    setLoaded(true);
+  }, []);
+
+  // Save the cart every time it changes
+  useEffect(() => {
+    if (loaded) localStorage.setItem("cart", JSON.stringify(items));
+  }, [items, loaded]);
 
   const addToCart = (product, qty = 1) => {
     setItems((prev) => {
