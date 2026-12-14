@@ -7,6 +7,7 @@ import Nav from './Nav'
 import { CiHeart } from "react-icons/ci";
 import { IoCartOutline } from "react-icons/io5";
 import CartCount from './CartCount';
+import WishlistCount from "@/components/WishlistCount";
 
 
 /* Used React icons and buttons from Matrials UI along with react swiper */
@@ -30,13 +31,14 @@ const Header = () => {
                         </div>
 
                         <div className='flex items-center gap-3'>
-                            <Link href={"/wishlist"} className='relative'>
+                            <Link href="/wishlist" className="relative">
                             <CiHeart size= {30} className='text-black-800 hover:text-primary'/>
+                            <WishlistCount />
                             </Link>
 
 
                             <Link href={"/cart"} className='relative'>
-                            <IoCartOutline size= {30} className='text-black-800 hover:bg-red-600'/>
+                            <IoCartOutline size= {30} className='text-black-800 hover:text-primary'/>
                             <CartCount />
                             </Link>
                         </div>    
