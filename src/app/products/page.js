@@ -3,6 +3,7 @@ import Sidebar from "@/components/Sidebar";
 import SortByMenu from "@/components/SortByMenu";
 import { getAllProducts } from "@/data/products";
 import AddToCartButton from "@/components/AddToCartButton";
+import WishlistButton from "@/components/WishlistButton";
 
 export default function ProductsPage() {
   const products = getAllProducts();
@@ -27,6 +28,7 @@ export default function ProductsPage() {
               key={product.id}
               className="flex flex-col rounded-lg border bg-white p-3 transition duration-200 hover:-translate-y-1 hover:shadow-lg"
             >
+              <WishlistButton product={product} />
               <Link href={`/products/${product.id}`} className="flex-1">
                 <img
                   src={product.image}
