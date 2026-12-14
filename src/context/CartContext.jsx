@@ -63,8 +63,8 @@ export function CartProvider({ children }) {
   const subtotal = items.reduce((sum, i) => sum + i.price * i.qty, 0);
 
   return (
-    <CartContext.Provider
-      value={{ items, addToCart, updateQty, removeFromCart, totalItems, subtotal }}
+        <CartContext.Provider
+      value={{ items, addToCart, updateQty, removeFromCart, totalItems, subtotal, loaded }}
     >
       {children}
     </CartContext.Provider>
