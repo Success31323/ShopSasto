@@ -76,7 +76,12 @@ export default function CartPage() {
         </div>
         <hr />
         <button className="w-full rounded bg-primary py-2 font-medium text-white transition duration-200 hover:brightness-90 hover:shadow-md active:scale-95">
+                  <Link
+          href="/checkout"
+          className="block w-full rounded bg-primary py-2 text-center font-medium text-white transition duration-200 hover:brightness-90 hover:shadow-md active:scale-95"
+        >
           Proceed to Checkout
+        </Link>
         </button>
       </div>
     </section>
