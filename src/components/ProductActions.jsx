@@ -1,10 +1,12 @@
 "use client";
 import { useState } from "react";
 import { useCart } from "@/context/CartContext";
+import { useWishlist } from "@/context/WishlistContext";
 
 export default function ProductActions({ product }) {
   const [qty, setQty] = useState(1);
-  const [liked, setLiked] = useState(false);
+  const { toggleWishlist, isInWishlist } = useWishlist();
+  const liked = isInWishlist(product.id);
   const outOfStock = product.stock === 0;
   const { addToCart } = useCart();
   const [added, setAdded] = useState(false);
@@ -57,7 +59,7 @@ export default function ProductActions({ product }) {
 
       {/* Wishlist heart */}
       <button
-        onClick={() => setLiked(!liked)}
+        onClick={() => toggleWishlist(product)}
         aria-label="Add to wishlist"
         className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-200 text-gray-600 transition duration-200 hover:bg-gray-300 hover:text-red-500 active:scale-90"
       >
